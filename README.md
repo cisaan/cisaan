@@ -19,11 +19,11 @@ Cybersecurity fundamentals · DevSecOps · Threat detection · AI algorithms · 
 
 ## Building now
 
-### AI Video Forensics Toolkit — in progress
+### [AI Video Forensics Toolkit](https://github.com/cisaan/ai-video-forensics-toolkit) — in progress
 
 A Python project for responsible initial review of digital video: inspecting file metadata, recording integrity information, and producing a readable evidence report. It will not claim to prove that a video is genuine or edited.
 
-**Current milestone:** Define the project structure and safe sample-data workflow.  
+**Current milestone:** Project scope, ethical boundaries, and reporting approach documented.  
 **Next milestone:** Extract metadata and generate a simple forensic report.
 
 ## How I work
