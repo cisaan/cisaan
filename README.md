@@ -1,33 +1,34 @@
 # Zeeshan Nasir
 
-### Graduate Data Engineer · MSc Artificial Intelligence
+### Graduate Technology Engineer · MSc Artificial Intelligence
 
-I build practical data tools with Python, SQL, APIs and automation. My work focuses on turning public and operational data into clear search tools, dashboards and repeatable reporting workflows, with careful attention to data quality, privacy and documentation.
+I build practical software, data and security tools with Python, SQL, APIs and automation. My work turns real operational problems into clear, tested and documented applications, with careful attention to privacy, reliability and responsible use.
 
-## What I work with
+## Core capabilities
 
-- **Data and automation:** Python, SQL, SQLite, REST APIs, data cleaning, structured data and GitHub Actions
+- **Software and data:** Python, SQL, SQLite, REST APIs, data cleaning and structured reporting
 - **Dashboards and applications:** JavaScript, Chart.js, HTML/CSS, PyQt and browser-based visualisation
-- **Engineering:** Git/GitHub, Linux, Bash, YAML, testing, debugging and CI/CD workflows
-- **AI and security:** AI planning, intelligent systems, explainability and privacy-conscious data handling
+- **Engineering and delivery:** Git/GitHub, Linux, Bash, YAML, testing, debugging, GitHub Actions and CI/CD
+- **AI and security:** machine learning, explainability, AI planning, digital forensics and privacy-conscious design
 
-## Featured data work
+## Featured projects
 
-| Project | Evidence of capability |
+| Project | What it demonstrates |
 | --- | --- |
-| [UK Sponsor Tool](https://github.com/cisaan/uk-sponsor-tool) · [Live tool](https://zeeshan.cisaan.workers.dev/visa-sponsor) | Python pipeline that downloads the UK Home Office sponsor register, cleans and groups records by route, region and town, and publishes refreshed data through GitHub Actions. |
+| [Explainable Phishing-URL Classifier](https://github.com/cisaan/explainable-phishing-url-classifier) | Offline Python classifier using transparent URL-syntax features and a Bernoulli Naive Bayes baseline, with JSON output, white-box and black-box tests, and passing GitHub Actions CI. |
+| [AI Video Forensics Toolkit](https://github.com/cisaan/ai-video-forensics-toolkit) | Responsible metadata, timestamp and SHA-256 file-integrity inspection with reproducible JSON and Markdown evidence reports. |
+| [UK Sponsor Tool](https://github.com/cisaan/uk-sponsor-tool) · [Live tool](https://zeeshan.cisaan.workers.dev/visa-sponsor) | Python pipeline that processes the UK Home Office sponsor register and publishes refreshed data through GitHub Actions. |
+| [CVE Vulnerability Dashboard](https://zeeshan.cisaan.workers.dev/cve-dashboard) | Combines NVD and EPSS data through APIs to support vulnerability prioritisation by severity, likelihood and vendor. |
 | [UK Salary Checker](https://zeeshan.cisaan.workers.dev/salary-checker) | Dashboard using ONS salary data, regional filtering, take-home-pay calculations and trend visualisation. |
-| [CVE Vulnerability Dashboard](https://zeeshan.cisaan.workers.dev/cve-dashboard) | Combines NVD and EPSS data through APIs and presents vulnerabilities by severity, likelihood and vendor. |
 | [Digital Occurrence Book](https://github.com/cisaan/D-O-B-Digital) | Python/PyQt application with structured SQLite records and automated PDF reporting. |
-| [AI Video Forensics Toolkit](https://github.com/cisaan/ai-video-forensics-toolkit) | Python project for responsible metadata and file-integrity inspection with clear evidence reports. |
 
 ## How I work
 
-I start with a real user or data problem, make the data flow explicit, test outputs, document limitations and build something another person can run and understand.
+I start with a real user, security or data problem, make the data flow explicit, test the important behaviour, document limitations and build something another person can run and understand.
 
 ## Current focus
 
-Developing deeper practical skills in data pipelines, data modelling, data quality and business intelligence while completing an MSc in Artificial Intelligence.
+I am developing deeper practical skills across software engineering, secure automation, data pipelines and explainable AI while completing an MSc in Artificial Intelligence.
 
 ## Connect
 
