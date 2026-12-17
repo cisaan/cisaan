@@ -4,6 +4,16 @@
 
 I build practical software, data and security tools with Python, SQL, APIs and automation. My work turns real operational problems into clear, tested and documented applications, with careful attention to privacy, reliability and responsible use.
 
+## Latest project update: What changes when a video is re-exported?
+
+I added a reproducible demo to the AI Video Forensics Toolkit, using a synthetic test clip, an exact copy as a control, and a resized, re-encoded export. The toolkit code stayed the same; the update adds sample clips, a script to recreate them, and the recorded results.
+
+- **What changed:** The exact copy kept the same SHA-256 hash. The re-export had a different hash, a smaller file size, and a lower resolution (320 × 240 → 240 × 180).
+- **Who can use it:** Students and junior analysts can rerun the comparison to practise checking file integrity and reporting observable differences without using sensitive footage.
+- **Main challenge:** A changed hash tells you the files aren’t byte-for-byte identical. It doesn’t tell you why they differ or prove tampering, authenticity, or AI generation.
+
+[Run the demo and see the results](https://github.com/cisaan/ai-video-forensics-toolkit/tree/docs/synthetic-reexport-demo/docs/reexport-demo)
+
 ## Core capabilities
 
 - **Software and data:** Python, SQL, SQLite, REST APIs, data cleaning and structured reporting
