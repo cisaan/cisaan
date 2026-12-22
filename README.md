@@ -6,13 +6,14 @@ I build practical software, data and security tools with Python, SQL, APIs and a
 
 ## Latest project update: What changes when a video is re-exported?
 
-I added a reproducible demo to the AI Video Forensics Toolkit, using a synthetic test clip, an exact copy as a control, and a resized, re-encoded export. The toolkit code stayed the same; the update adds sample clips, a script to recreate them, and the recorded results.
+The AI Video Forensics Toolkit now includes a controlled comparison of five synthetic video files: an original, an exact copy, a container-only remux, a same-resolution re-encode and a resized re-export.
 
-- **What changed:** The exact copy kept the same SHA-256 hash. The re-export had a different hash, a smaller file size, and a lower resolution (320 × 240 → 240 × 180).
-- **Who can use it:** Students and junior analysts can rerun the comparison to practise checking file integrity and reporting observable differences without using sensitive footage.
-- **Main challenge:** A changed hash tells you the files aren’t byte-for-byte identical. It doesn’t tell you why they differ or prove tampering, authenticity, or AI generation.
+- **What changed:** The exact copy retained its SHA-256 hash. The remux changed the hash without changing the file size, dimensions or decoded-frame records. The same-resolution re-encode changed the decoded-frame records.
+- **AI research extension:** A separate Python evaluator measures changes in false-positive and false-negative rates using supplied, labelled detector scores. All 11 local unit tests passed; no actual detector accuracy is claimed yet.
+- **Who benefits:** Students and junior analysts can reproduce the results and practise distinguishing file integrity, observable video differences and AI classification without using sensitive footage.
+- **Main challenge:** Neither a hash difference nor a detector score establishes authenticity. A credible detector comparison needs verified labels, a fixed threshold and representative test data.
 
-[Run the demo and see the results](https://github.com/cisaan/ai-video-forensics-toolkit/tree/docs/synthetic-reexport-demo/docs/reexport-demo)
+[Extended experiment, results and reproduction instructions](https://github.com/cisaan/ai-video-forensics-toolkit/blob/docs/synthetic-reexport-demo/docs/reexport-demo/extended-experiment.md)
 
 ## Core capabilities
 
